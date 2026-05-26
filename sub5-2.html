@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>가맹문의</title>
+  <link rel="shortcut icon" href="image/flogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header include-html="header.html"></header>
+
+  <div class="sub5-visual">
+    <img src="image/sub5-banner.png" alt="sub5banner">
+  </div>
+
+  <section class="franchise-wrap">
+
+  <div class="franchise-title">
+    <h2><b>가맹</b><span>신청</span></h2>
+    <p>
+      다시봄날과 함께 성장할 파트너를 모집합니다.
+    </p>
+  </div>
+
+  <form class="franchise-form">
+
+    <div class="form-row">
+      <div class="input-box">
+        <label>이름</label>
+        <input type="text" placeholder="이름을 입력해주세요">
+      </div>
+
+      <div class="input-box">
+        <label>연락처</label>
+        <input type="text" placeholder="연락처를 입력해주세요">
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="input-box">
+        <label>이메일</label>
+        <input type="email" placeholder="이메일을 입력해주세요">
+      </div>
+
+      <div class="input-box">
+        <label>희망 지역</label>
+        <select>
+          <option>지역 선택</option>
+          <option>서울</option>
+          <option>경기</option>
+          <option>인천</option>
+          <option>부산</option>
+          <option>그 외 지역</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="input-box full">
+        <label>상담 문의 방법</label>
+
+        <div class="radio-wrap">
+          <label><input type="radio" name="open"> 전화</label>
+          <label><input type="radio" name="open"> 방문</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="input-box full">
+        <label>문의내용</label>
+        <textarea placeholder="문의내용을 입력해주세요"></textarea>
+      </div>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      가맹 신청하기
+    </button>
+
+  </form>
+
+</section>
+
+  <footer include-html="footer.html"></footer>
+
+
+  <!-- Script Source -->
+    <script src="js/includeHTML.js"></script>
+    <script src="js/includeRouter.js"></script>
+    <script src="js/index.js"></script>
+    <script>
+      includeHTML( function () {
+        initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+        includeRouter( function () {
+          initAll(); // 페이지 바뀔 때
+        });
+      });
+    </script>
+</body>
+</html>

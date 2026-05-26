@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>상담문의</title>
+  <link rel="shortcut icon" href="image/flogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="wrap">
+    <header include-html="header.html"></header>
+
+    <div class="sub4-visual">
+      <img src="image/sub4-banner1.png" alt="sub1visual">
+    </div>
+
+    <div class="container">
+        <div class="tab-menu">
+            <button type="button" class="tab-item active"><a href="sub4-1.html">상담문의</a></button>
+            <button type="button" class="tab-item"><a href="sub4-2.html">챗봇예약</a></button>
+        </div>
+
+        <div class="notice-section">
+            <h3 class="notice-title">* 해외여행이력 조사안내</h3>
+            <p class="notice-text">
+                최근 한달이내 해외여행이력(특히 중국/북미/유럽 등)이 있으신 분들은 내원 전 카톡이나 전화 문의 부탁드립니다.<br>
+                감염병 예방을 위한 조치이니 적극 협조 부탁드립니다.
+            </p>
+        </div>
+
+        <form class="consult-form">
+            <div class="form-group">
+                <input type="text" placeholder="성함을 입력해주세요." required>
+            </div>
+            
+            <div class="form-group">
+                <input type="tel" placeholder="연락처" required>
+            </div>
+            
+            <div class="form-group">
+                <input type="text" placeholder="거주 지역">
+            </div>
+            
+            <div class="form-group">
+                <textarea placeholder="상담을 원하시는 내용(자세히)과 예약 날짜와 시간을 기재해주세요" rows="6"></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">상담신청</button>
+        </form>
+    </div>
+
+
+    <footer include-html="footer.html"></footer>
+
+    <!-- Script Source -->
+    <script src="js/includeHTML.js"></script>
+    <script src="js/includeRouter.js"></script>
+    <script src="js/index.js"></script>
+    <script>
+      includeHTML( function () {
+        initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+        includeRouter( function () {
+          initAll(); // 페이지 바뀔 때
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>

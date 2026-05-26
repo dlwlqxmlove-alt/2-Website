@@ -1,0 +1,16 @@
+/* 
+전체 페이지에서 사용할 웹폰트, 아이콘폰트 등을 넣는다.
+CDN 주소와 함께 font-family이름도 함께 복사해두고 주석을 걸어둔다.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+
+/* font-family: 'Noto Sans KR', sans-serif; */
+
+body{font-family: 'Noto Sans KR', sans-serif;}
+
+footer{
+  font-family: fontawesome;
+  font-family: "Montserrat", sans-serif;
+}

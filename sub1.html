@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>병원소개</title>
+  <link rel="shortcut icon" href="image/flogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="wrap">
+    <header include-html="header.html"></header>
+
+    <div class="sub1-visual">
+      <h2>다시봄날의 원칙</h2>
+      <p>정직한 진료, 올바른 아름다움</p>
+      <img src="image/card1.jpg" alt="sub1visual">
+    </div>
+
+    <div class="sub1-page">
+      <div class="sub1-container">
+        <h2>다시봄날 <span>3正의 원칙</span></h2>
+        <div class="subtitle">springday clinic</div>
+      </div>
+
+      <div class="sub1c">
+        <div class="content">
+          <h3 class="item-title">정직</h3>
+          <p class="item-desc">
+            언제나 초심을 잃지 않고<br>
+            <span class="item-text">정직한 진료</span>를 하겠습니다.
+          </p>
+        </div>
+
+        <div class="content-item">
+          <h3 class="item-title">정품</h3>
+          <p class="item-desc">
+            <span class="item-text">정품을 사용</span>하는<br>
+            양심있는 진료 및 시술로 보답합니다.
+          </p>
+        </div>
+
+        <div class="content-item">
+          <h3 class="item-title">정량</h3>
+          <p class="item-desc">
+            <span class="item-text">정량의 시술만</span> 고수하며 필요이상의<br>
+            고수요이상의 약물회석은 하지 않습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  <div class="sub1-banner">
+    <div class="banner-content">
+      <h2 class="main-title">여러분의 <span>봄날</span>을 되찾아줄 <span>주치의</span>가 되어드리겠습니다.</h2>
+      
+      <p class="sub-title1">쁘띠시술, 리프팅, 비만, 피부, 두피, 영양주사, 예방접종까지!</p>
+      <p class="sub-title1">소중한 당신의 라이프 토탈 올인원 케어는 다시봄날에 맡겨주세요.</p>
+      
+      <p class="sub-title2"><b>다시봄날</b>과 인연을 맺은 여러분들께 행운이 될 수 있도록</p>
+      <p class="sub-title2">소중한 여러분의 주치의, 우리 가족의 믿음직스러운 주치의가 되어 드리겠습니다.</p>
+    </div>
+  </div>
+
+    <footer include-html="footer.html"></footer>
+  </div>
+
+
+    <!-- Script Source -->
+  <script src="js/includeHTML.js"></script>
+	<script src="js/includeRouter.js"></script>
+  <script src="js/index.js"></script>
+  <script>
+    includeHTML( function () {
+      initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+      includeRouter( function () {
+        initAll(); // 페이지 바뀔 때
+      });
+    });
+  </script>
+</body>
+</html>

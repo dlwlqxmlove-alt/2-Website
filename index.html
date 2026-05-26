@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>다시봄날의원</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="shortcut icon" href="image/flogo.png">
+  <!-- 아이콘폰트 등 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <!-- 화면에 나오는 순서대로 include작성한다. -->
+  <div id="wrap">
+    <header include-html="header.html"></header>
+
+    <!-- main1_________________________________- -->
+  <div class="main v">
+      <div class="main-visual">
+        <div class="visual-slide">
+          <img src="image/mainvisual1.png" alt="mainvisual">
+        </div>
+        <div class="visual-slide">
+          <img src="image/mainvisual2.png" alt="mainvisual">
+        </div>
+        <div class="visual-slide">
+          <img src="image/mainvisual3.png" alt="mainvisual">
+        </div>
+      </div>
+      <div class="visual-button-next"></div>
+      <div class="visual-button-prev"></div>              
+      <div class="visual-pagination"></div>
+  </div>
+
+  <!-- main2_________________________________ -->
+  <section class="card-section">
+    <h2 class="reveal">다시봄날의원에는<br><strong>3가지가 없습니다.</strong></h2>
+    <div class="card-wrapper">
+      <div class="card-box reveal">
+        <div class="card">
+          <img src="image/card1.jpg" alt="과잉진료 없음">
+          <span class="number">01</span>
+        </div>
+        <div class="card-text">과잉진료가 없습니다.</div>
+      </div>
+      
+      <div class="card-box reveal">
+        <div class="card">
+          <img src="image/card2.jpg" alt="정품 사용">
+          <span class="number">02</span>
+        </div>
+        <div class="card-text">저렴한 재료를 쓰지 않습니다.</div>
+      </div>
+
+      <div class="card-box reveal">
+        <div class="card">
+          <img src="image/card3.jpg" alt="합리적 시술">
+          <span class="number">03</span>
+        </div>
+        <div class="card-text">불필요한 고가 시술을 하지 않습니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- main3_________________________________ -->
+  <section class="info-section">
+    <div class="info-title">
+      <p>진료를 마음 편히 맡길 수 있는 곳</p>
+      <h2>포토샵 보정과 같은 결과가 가능한 이유는?</h2>
+    </div>
+
+    <div class="info-container">
+      <div class="info-row reveal">
+        <div class="info-img">
+          <img src="image/box1.png" alt="">
+        </div>
+        <div class="info-text beige">
+          <h3>황금비율을 찾습니다.</h3>
+          <span>Golden Ratio</span>
+          <p>시술하는 부위만 보지 않습니다.<br>머리부터 발끝까지 전체에서 균형, 대칭의 황금비율을 찾습니다.</p>
+        </div>
+      </div>
+
+      <div class="info-row reveal">
+        <div class="info-img">
+          <img src="image/box2.jpg" alt="">
+        </div>
+        <div class="info-text brown">
+          <h3>맞춤형 시술을 원합니다.</h3>
+          <span>Customized Procedure</span>
+          <p>라인과 균형을 고려한 유일무이한 디자인 감각으로 맞춤형 시술을 합니다.</p>
+        </div>
+      </div>
+
+      <div class="info-row reveal">
+        <div class="info-img">
+          <img src="image/box3.png" alt="">
+        </div>
+        <div class="info-text gray">
+          <h3>볼륨을 연구합니다.</h3>
+          <span>Volumizing</span>
+          <p>여성의 아름다움을 상징하는 몸의 중심부인 볼륨을 끊임없이 탐구하고 연구합니다. 같은 양이라도 더 살아나는 볼륨으로 시술하는 노하우가 함께 합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <footer include-html="footer.html"></footer>
+  </div>
+
+
+  <!-- Script Source -->
+  <script src="js/includeHTML.js"></script>
+	<script src="js/includeRouter.js"></script>
+  <script src="js/index.js"></script>
+  <script>
+    includeHTML( function () {
+      initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+      includeRouter( function () {
+        initAll(); // 페이지 바뀔 때
+      });
+    });
+  </script>
+</body>
+</html>

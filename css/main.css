@@ -1,0 +1,247 @@
+/* 메인비주얼 ___________________________ */
+.main{flex: 1;}
+.main.v{
+  position: relative;
+  width: 100%;
+  height: 600px; 
+  margin-top: 0; 
+  overflow: hidden;
+}
+.main-visual{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out; 
+}
+
+.visual-slide{
+  min-width: 100%;
+  height: 100%;
+}
+.visual-slide img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+.visual-button-next,
+.visual-button-prev {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visual-button-prev {left: 20px;}
+.visual-button-next {right: 20px;}
+
+.visual-button-prev:after {content: '◀'; color: #fff;}
+.visual-button-next:after {content: '▶'; color: #fff;}
+
+.visual-pagination{
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.swiper-pagination-bullet{
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  opacity: 0.5;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.swiper-pagination-bullet-active{
+  opacity: 1;
+  background: #31A8A8; 
+}
+
+/* 메인 card __________________________ */
+.card-section{
+  padding: 100px 0;
+  background: linear-gradient(180deg, #FDFBF7 0%, #F2EDE4 100%);
+  text-align: center;
+}
+
+.card-section h2{
+  font-size: 25px;
+  color: #444;
+  line-height: 1.4;
+  font-weight: 300;
+  margin-bottom: 80px;
+}
+.card-section h2 strong{
+  display: block;
+  font-weight: 600;
+  font-size: 30px;
+  color: #555;
+}
+
+.card-wrapper{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px; 
+  margin: 0 auto;
+}
+
+.card-box{
+  flex: 1;
+  max-width: 320px; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+  text-align: center;
+}
+
+.card{
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.card img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.number{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.card-text{
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* --- 애니메이션 설정 --- */
+.reveal{
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active{
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+.card-wrapper .card-box:nth-child(1).active{transition-delay: 0.2s;}
+.card-wrapper .card-box:nth-child(2).active{transition-delay: 0.4s;}
+.card-wrapper .card-box:nth-child(3).active{transition-delay: 0.6s;}
+
+
+/* 메인 box __________________________ */
+.info-section{
+  padding: 150px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.info-title p{
+  color: #999; 
+  font-size: 25px; 
+  margin-bottom: 10px; 
+}
+.info-title h2{ 
+  font-size: 32px; 
+  font-weight: 700; 
+  margin-bottom: 80px; 
+  color: #555;
+}
+.info-container{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 50px; 
+}
+.info-row{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.info-row:nth-child(even){
+  flex-direction: row-reverse;
+}
+.info-img{
+  flex: 1.2; 
+  height: 400px;
+  border-radius: 40px;
+  overflow: hidden;
+}
+.info-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.info-text{
+  flex: 1;
+  height: 350px; 
+  border-radius: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 50px;
+  text-align: left;
+  color: #555;
+}
+
+.info-text.beige{background-color: #F2EDE4;}
+.info-text.brown{
+  background-color: #D9C3A9; 
+  color: #fff; 
+}
+.info-text.gray{ 
+  background-color: #8C8682; 
+  color: #fff; 
+}
+.info-text h3{ 
+  font-size: 24px; 
+  margin-bottom: 5px; 
+}
+.info-text span{ 
+  font-size: 14px; 
+  opacity: 0.8; 
+  margin-bottom: 25px; 
+  display: block; 
+}
+.info-text p{ 
+  font-size: 16px; 
+  line-height: 1.6; 
+}
+
+.info-row{
+  opacity: 0;
+  transform: translateY(30px);
+
+  transition: opacity 1.5s ease-out, transform 1.5s ease-out;
+}
+.info-row.active{
+  opacity: 1;
+  transform: translateY(0);
+}

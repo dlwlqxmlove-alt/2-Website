@@ -1,0 +1,259 @@
+@import url('https://cdn.jsdelivr.net/npm/@xpressengine/xeicon@2.3.3/xeicon.min.css');
+
+/* sub5-1____________________________________ */
+.sub5-visual{
+  margin-bottom: 100px;
+}
+.sub5-visual img{
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  margin-top: 100px;
+}
+
+.sub5-map{
+  width: 100%;
+  height: 100%;
+
+}
+
+.history {
+  display: flex;
+  justify-content: center;
+}
+
+.history img {
+  max-width: 100%;
+}
+.history-slider{
+  width: 100%;
+  max-width: 1400px;
+  margin: 50px auto;
+  overflow: hidden;
+  position: relative;
+}
+.slides{
+  position: relative;
+  width: 100%;
+  height: 800px;
+}
+.slide{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.slide.active{
+  opacity: 1;
+  z-index: 1;
+}
+.slide img{
+  width: 80%;
+  height: 80%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+.faq-acc{
+  background-color: #4A4A4A;
+  color: #fff;
+  font-weight: 300;
+  color: #fff;
+  width: 100%;
+  height: 500px;
+  margin: auto;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.faq-acc{
+  background-color: #4A4A4A;
+  color: #fff;
+  width: 100%;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.accordion-faq h2{
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+}
+.accordion{
+  margin-top: 30px;
+}
+.accordion .faq{
+  transition: 0.5s;
+}
+.accordion-faq h2 span{
+  color: #31A8A8 ;
+  font-weight: 700;
+  margin-left: 10px;
+}
+.accordion .faq_title,
+.accordion .faq_text {
+  color: #fff;
+  padding: 10px 15px;
+  margin-bottom: 7px;
+}
+.accordion .faq_title{
+  cursor: pointer;
+  transition: 0.35s;
+  background-color: #31A8A8;
+}
+.accordion .faq_text{
+  background-color: #fff;
+  color: #666;
+  font-weight: 500;
+}
+.accordion .faq_title:after {
+  content: '\e9c5';
+  font-family: xeicon;
+  float: right;
+  margin-top: 5px;
+  transition: 0.35s;
+}
+.faq{
+  max-width: 1000px;
+}
+
+.faq_answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out;
+}
+.faq.active .faq_answer {
+  max-height: 200px;
+  transition: max-height 0.5s;
+}
+
+.faq.active .faq_title:after {transform: rotate(45deg);}
+.faq.active .faq_title{background-color: #31A8A8;}
+
+/* sub5-2____________________________________ */
+.franchise-wrap{
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px;
+  background-color: #fff;
+  border-radius: 30px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
+.franchise-title{
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.franchise-title h2{
+  font-size: 52px;
+  font-weight: 300;
+  color: #555;
+}
+
+.franchise-title h2 span{
+  color: #31A8A8;
+  font-weight: 700;
+  margin-left: 10px;
+}
+
+.franchise-title p{
+  margin-top: 20px;
+  color: #777;
+  font-size: 18px;
+}
+
+.franchise-form{
+  width: 100%;
+}
+
+.form-row{
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.input-box{
+  flex: 1;
+}
+
+.input-box.full{
+  flex: 1;
+}
+
+.input-box label{
+  display: block;
+  margin-bottom: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #555;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 18px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+  border-color: #31A8A8;
+  outline: none;
+}
+
+.input-box textarea{
+  height: 180px;
+  resize: none;
+}
+
+.radio-wrap{
+  display: flex;
+  gap: 30px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.radio-wrap label{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.radio-wrap input[type="radio"]{
+  width: 18px;
+  height: 18px;
+}
+
+.submit-btn{
+  width: 100%;
+  height: 65px;
+  border: none;
+  border-radius: 15px;
+  background-color: #31A8A8;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover{
+  background-color: #278d8d;
+  transform: translateY(-3px);
+}
+

@@ -1,0 +1,17 @@
+/* 
+모든 페이지 사용하는 스타일을 작성한다.
+예를 들어...
+모든 페이지에 들어가는 큰제목,중간제목,소제목등....
+2번 이상 적용되는 것들은 모두 공통 css에 넣는다.
+*/
+body{
+  position: relative;
+  height: 100;
+}
+
+#wrap{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+  padding-top: 100px;
+}

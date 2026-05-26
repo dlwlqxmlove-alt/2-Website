@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>첫방문 혜택</title>
+  <link rel="shortcut icon" href="image/flogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header include-html="header.html"></header>
+
+  <div class="sub2-banner2">
+    <img src="image/sub2-banner2.png" alt="sub2banner">
+  </div>
+
+  <div class="pm-menu">
+    <button class="pm-menu-item pm-active"><p><a href="sub2-1.html">이달의 이벤트</a></p></button>
+    <button class="pm-menu-item"><a href="sub2-2">첫방문 혜택</a></button>
+  </div>
+
+  <section class="wb-container">
+    
+    <div class="wb-top-banner">
+      <span class="wb-badge">Welcome Event</span>
+      <h2 class="wb-banner-title">첫 방문 고객 전원 특별 혜택</h2>
+      <p class="wb-banner-desc">
+        처음 방문하시는 모든 분께<br>
+        초진 상담 + 피부 진단 서비스를 제공합니다.
+      </p>
+      <div class="wb-banner-price">
+        <span class="wb-highlight">무료</span> / 초진 상담비 면제
+      </div>
+    </div>
+
+    <h3 class="wb-section-title">혜택구성</h3>
+
+    <div class="wb-card-wrap">
+        
+      <div class="wb-card">
+        <div class="wb-card-icon">🩺</div>
+        <h4 class="wb-card-title">초진 상담 무료</h4>
+        <p class="wb-card-desc">전문의 1:1 상담<br>30분 기준</p>
+      </div>
+
+      <div class="wb-card">
+        <div class="wb-card-icon">📝</div>
+        <h4 class="wb-card-title">피부 분석 제공</h4>
+        <p class="wb-card-desc">피부 정밀 분석<br>스킨케어 컨설팅</p>
+      </div>
+
+      <div class="wb-card">
+        <div class="wb-card-icon">❤️</div>
+        <h4 class="wb-card-title">건강 설문 분석</h4>
+        <p class="wb-card-desc">생활습관 기반<br>맞춤 건강 조언</p>
+      </div>
+
+      <div class="wb-card">
+        <div class="wb-card-icon">📸</div>
+        <h4 class="wb-card-title">before 사진 촬영</h4>
+        <p class="wb-card-desc">치료 전 기록용</p>
+      </div>
+
+    </div>
+
+    <div class="wb-info-box">
+      <h4 class="wb-info-title">이용안내</h4>
+      <ul class="wb-info-list">
+        <li>본 혜택은 첫 방문 고객에 한해 1회 제공됩니다.</li>
+        <li>사전 예약 필수 (당일 예약 불가)</li>
+        <li>본인 확인 후 혜택이 적용됩니다.</li>
+      </ul>
+    </div>
+
+</section>
+
+  <footer include-html="footer.html"></footer>
+
+  <!-- Script Source -->
+  <script src="js/includeHTML.js"></script>
+	<script src="js/includeRouter.js"></script>
+  <script src="js/index.js"></script>
+  <script>
+    includeHTML( function () {
+      initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+      includeRouter( function () {
+        initAll(); // 페이지 바뀔 때
+      });
+    });
+  </script>
+</body>
+</html>

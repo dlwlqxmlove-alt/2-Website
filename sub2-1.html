@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이달의이벤트</title>
+  <link rel="shortcut icon" href="image/flogo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="wrap">
+    <header include-html="header.html"></header>
+
+    <div class="sub2-banner1">
+      <img src="image/sub2-banner2.png" alt="sub2banner">
+    </div>
+
+    <section class="evt-container">
+      <div class="evt-tab-menu">
+        <button class="evt-tab-item evt-active"><p><a href="sub2-1.html">이달의 이벤트</a></p></button>
+        <button class="evt-tab-item"><a href="sub2-2.html">첫방문 혜택</a></button>
+      </div>
+
+      <div class="evt-flex-list">
+        
+        <div class="evt-card">
+          <div class="evt-card-img"><img src="image/evnet1.png" alt="이벤트1"></div>
+          <a href="#none" class="evt-btn-detail">자세히 보기</a>
+        </div>
+        <div class="evt-card">
+          <div class="evt-card-img"><img src="image/evnet2.png" alt="이벤트2"></div>
+          <a href="#none" class="evt-btn-detail">자세히 보기</a>
+        </div>
+        <div class="evt-card">
+          <div class="evt-card-img"><img src="image/evnet3.png" alt="이벤트3"></div>
+          <a href="#none" class="evt-btn-detail">자세히 보기</a>
+        </div>
+        <div class="evt-card">
+          <div class="evt-card-img"><img src="image/evnet4.png" alt="이벤트4"></div>
+          <a href="#none" class="evt-btn-detail">자세히 보기</a>
+        </div>
+        <div class="evt-card">
+          <div class="evt-card-img"><img src="image/evnet5.png" alt="이벤트5"></div>
+          <a href="#none" class="evt-btn-detail">자세히 보기</a>
+        </div>
+        <div class="evt-card">
+          <div class="evt-card-img"><img src="image/evnet6.png" alt="이벤트6"></div>
+          <a href="#none" class="evt-btn-detail">자세히 보기</a>
+          </div>
+      </div>
+    </section>
+
+
+
+    <footer include-html="footer.html"></footer>
+  </div>
+
+
+
+
+
+
+
+
+  <!-- Script Source -->
+  <script src="js/includeHTML.js"></script>
+	<script src="js/includeRouter.js"></script>
+  <script src="js/index.js"></script>
+  <script>
+    includeHTML( function () {
+      initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+      includeRouter( function () {
+        initAll(); // 페이지 바뀔 때
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+/* sub2-banner____________________________________ */
+.sub2-banner{
+  width: 100%;
+  height: 100%;
+}
+.sub2-banner2 img{
+  margin-top: 100px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 100px;
+  overflow: cover;
+}
+
+.sub2-banner1 img{
+  width: 100%;
+  height: 100%;
+  overflow: cover;
+}
+
+.evt-container{
+  max-width: 1200px;
+  width: 100%;
+  margin: 50px auto;
+  padding: 0;
+}
+
+/* sub2-1-event____________________________________ */
+.evt-tab-menu{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+  margin-top: 50px;
+}
+
+.evt-tab-item{
+  background: none;
+  border: none;
+  font-size: 22px;
+  font-weight: 500;
+  color: #777;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.evt-tab-item:hover{color: #31A8A8 ;}
+
+.evt-flex-list{
+  display: flex;
+  flex-wrap: wrap;     
+  flex-direction: row;    
+  justify-content: flex-start;
+  gap: 100px 30px;       
+  width: 100%;
+}
+
+.evt-card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: calc((100% - 60px) / 3); 
+  box-sizing: border-box;
+}
+
+.evt-card-img{
+  width: 100%;
+  aspect-ratio: 1 / 1; 
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+.evt-card-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.evt-btn-detail{
+  display: inline-block;
+  width: 160px;
+  padding: 10px 0;
+  border: 2px solid #31A8A8; 
+  border-radius: 50px;
+  text-align: center;
+  color: #888;
+  text-decoration: none;
+  font-size: 15px;
+}
+.evt-btn-detail:hover{
+  color: #fff;
+  background-color: #31A8A8;
+}
+
+/* sub2-2-event____________________________________ */
+.pm-menu{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.pm-menu-item{
+  background: none;
+  border: none;
+  font-size: 22px;
+  font-weight: 500;
+  color: #777;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+.pm-menu-item:hover{color: #31A8A8 ;}
+
+.wb-container{
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+  padding: 0 20px;
+  color: #444;
+}
+
+.wb-top-banner{
+  background-color: #5fa49f; 
+  border-radius: 30px;
+  padding:50px;
+  color: #fff;
+  margin-bottom: 100px;
+  background-image: radial-gradient(circle at top right, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 25%),
+  radial-gradient(circle at bottom left, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 20%);
+}
+
+.wb-badge{
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  letter-spacing: 0.5px;
+}
+
+.wb-banner-title{
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+
+}
+.wb-banner-desc{
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+.wb-banner-price{
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.wb-highlight{
+  font-weight: 700;
+  font-size: 16px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 2px;
+}
+
+.wb-section-title{
+  font-size: 22px;
+  font-weight: 600;
+  color: #777;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+.wb-card-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px; 
+  margin-bottom: 50px;
+}
+
+.wb-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: calc((100% - 30px) / 2); 
+  height: 150px;
+  border: 1px solid #cce1e0;
+  border-radius: 16px;
+  padding: 0 40px;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+.wb-card-icon{
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.wb-card-title{
+  font-size: 18px;
+  font-weight: 600;
+  color: #3b9792; 
+  margin: 0 0 8px 0;
+}
+
+.wb-card-desc{
+  font-size: 14px;
+  color: #888;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.wb-info-box{
+  background-color: #f2f5f5;
+  border-left: 8px solid #5fa49f;
+  border-radius: 4px 16px 16px 4px;
+  padding: 30px 40px;
+  margin-bottom: 100px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04); 
+}
+
+.wb-info-title{
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  color: #111111;
+}
+
+.wb-info-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wb-info-list li{
+  font-size: 16px;
+  color: #666;
+  line-height: 1.8;
+  position: relative;
+  padding-left: 20px;
+}
+
+.wb-info-list li::before{
+  content: "•";
+  color: #999;
+  font-weight: bold;
+  font-size: 18px;
+  position: absolute;
+  left: 0;
+  top: -1px;
+}
